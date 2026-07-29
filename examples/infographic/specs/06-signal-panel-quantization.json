@@ -1,0 +1,43 @@
+{
+  "title": "K3 把原生量化提前放进训练",
+  "subtitle": "量化不是模型训练完后的临时压缩：K3 从 SFT 阶段开始进行量化感知训练，再以低精度权重与激活部署。",
+  "kicker": "K3 SYSTEM / 06 / NATIVE QUANTIZATION",
+  "style": "signal-panel",
+  "layout": "cards",
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "nodes": [
+    {
+      "id": "qat",
+      "note": "01 / TRAINING",
+      "title": "QAT 从 SFT 开始",
+      "body": "训练阶段就模拟低精度数值行为，而不是部署前再补一次量化。",
+      "emphasis": true
+    },
+    {
+      "id": "weights",
+      "note": "02 / WEIGHTS",
+      "title": "MXFP4 权重",
+      "body": "模型权重使用 MXFP4，降低大规模 MoE 的部署存储与传输压力。"
+    },
+    {
+      "id": "activation",
+      "note": "03 / ACTIVATION",
+      "title": "MXFP8 激活",
+      "body": "运行时激活使用 MXFP8，在低精度与数值范围之间取得平衡。"
+    },
+    {
+      "id": "engines",
+      "note": "04 / ENGINES",
+      "title": "三套推荐引擎",
+      "body": [
+        "vLLM",
+        "SGLang",
+        "TokenSpeed"
+      ]
+    }
+  ],
+  "footer": "OFFICIAL MODEL CARD / MXFP4 WEIGHTS + MXFP8 ACTIVATIONS / QUANTIZATION-AWARE TRAINING"
+}

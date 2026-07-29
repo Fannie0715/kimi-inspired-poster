@@ -1,0 +1,51 @@
+{
+  "title": "K3 模型规格索引",
+  "subtitle": "把官方 Model Summary 的核心数字放在同一张图里：规模、激活量、深度、上下文与视觉入口。",
+  "kicker": "K3 MODEL INDEX / 04",
+  "style": "knowledge-index",
+  "layout": "cards",
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "nodes": [
+    {
+      "id": "total",
+      "note": "01 / CAPACITY",
+      "title": "总参数",
+      "metric": "2.8T",
+      "emphasis": true
+    },
+    {
+      "id": "active",
+      "note": "02 / COMPUTE",
+      "title": "激活参数",
+      "metric": "104B"
+    },
+    {
+      "id": "context",
+      "note": "03 / CONTEXT",
+      "title": "上下文长度",
+      "metric": "1,048,576"
+    },
+    {
+      "id": "layers",
+      "note": "04 / DEPTH",
+      "title": "模型层数",
+      "metric": "93"
+    },
+    {
+      "id": "vocab",
+      "note": "05 / TOKENS",
+      "title": "词表规模",
+      "metric": "160K"
+    },
+    {
+      "id": "vision",
+      "note": "06 / VISION",
+      "title": "MoonViT-V2",
+      "metric": "401M"
+    }
+  ],
+  "footer": "MOE / 96 ATTENTION HEADS / 69 KDA + 24 GATED MLA / TEXT + IMAGE"
+}

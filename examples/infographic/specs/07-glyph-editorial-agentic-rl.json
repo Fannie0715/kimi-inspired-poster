@@ -1,0 +1,36 @@
+{
+  "title": "百万 Token，不只是把上下文窗口做长",
+  "subtitle": "K3 通过持续训练获得长程 Agent 能力：\n反复推理、行动、观察、验证与调整。",
+  "kicker": "K3 POST-TRAINING / 07 / AGENTIC RL",
+  "style": "glyph-editorial",
+  "layout": "quote",
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "nodes": [
+    {
+      "id": "loop",
+      "note": "CORE LOOP",
+      "title": "1M Token 长程智能体训练循环",
+      "body": "推理 → 行动 → 观察 →\n验证 → 适应",
+      "emphasis": true
+    },
+    {
+      "id": "tools",
+      "note": "01 / TOOL HORIZON",
+      "title": "数百至数千次工具调用"
+    },
+    {
+      "id": "state",
+      "note": "02 / PERSISTENCE",
+      "title": "持久化轨迹与沙箱状态"
+    },
+    {
+      "id": "effort",
+      "note": "03 / REASONING",
+      "title": "low / high / max 多档推理强度"
+    }
+  ],
+  "footer": "RL 跨 GENERAL / AGENTIC / CODING 域，再通过 MULTI-TEACHER ON-POLICY DISTILLATION 整合进统一模型。"
+}

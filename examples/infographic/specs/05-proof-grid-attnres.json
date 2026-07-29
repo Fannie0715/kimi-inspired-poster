@@ -1,0 +1,29 @@
+{
+  "title": "AttnRes：深层网络不再逐层累加",
+  "subtitle": "标准残差连接固定累加之前的输出；Attention Residuals 改为用学习到的权重，按当前内容选择更早的表示。",
+  "kicker": "K3 ARCHITECTURE / 05 / DEPTH",
+  "style": "proof-grid",
+  "layout": "comparison",
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "nodes": [
+    {
+      "id": "baseline",
+      "note": "A / STANDARD RESIDUAL",
+      "title": "固定权重累加",
+      "body": "标准 PreNorm 残差以固定单位权重累积各层输出；网络加深时，单层贡献可能被稀释，隐藏状态幅值持续增长。",
+      "metric": "SUM h[i]"
+    },
+    {
+      "id": "attnres",
+      "note": "B / ATTENTION RESIDUAL",
+      "title": "按内容选择深度",
+      "body": "AttnRes 用每层学习到的 pseudo-query，对 embedding 与之前层表示计算 softmax 权重，再选择性聚合。",
+      "metric": "SUM alpha[i→l] × h[i]",
+      "emphasis": true
+    }
+  ],
+  "footer": "BLOCK ATTNRES 将层分块后再关注区块级表示，以降低完整跨层注意力的内存开销。"
+}

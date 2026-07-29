@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "name": "Kimi-Inspired Editorial Infographic V3",
+    "description": "A quiet computational visual system with optical cobalt light, cool mineral neutrals, refined geometric typography, and deterministic information layouts. It combines black orbital fields, low-bit moon diagrams, laboratory projections, knowledge indices, proof boards, signal panels, and high-contrast glyph pages without claiming official brand status.",
+    "source_references": [
+      "Kimi K3 promotional-film visual study",
+      "Kimi public website visual study",
+      "kimi-inspired-poster V1",
+      "helloianneo/ian-xiaohei-illustrations workflow study",
+      "three initial user-provided editorial and infographic references",
+      "three user-provided optical-minimal identity references dated 2026-07-29"
+    ],
+    "created_at": "2026-07-29"
+  },
+  "design_system": {
+    "color": {
+      "palette_type": "cool monochromatic with one cobalt-violet optical event",
+      "primary": {
+        "hex": "#0C0E12",
+        "role": "cool ink, black-field background, and dominant structural mass"
+      },
+      "secondary": {
+        "hex": "#F1F2F5",
+        "role": "silver-white field, light card, and cool atmospheric separation"
+      },
+      "accent": {
+        "hex": "#2454FF",
+        "role": "single optical signal, selected junction, cursor, or evidence marker below five percent of the canvas"
+      },
+      "neutral": {
+        "scale": {
+          "0": "#FFFFFF",
+          "50": "#F7F7F7",
+          "100": "#F1F2F5",
+          "200": "#D8DAE1",
+          "300": "#B3B8C2",
+          "400": "#888E97",
+          "500": "#575E6A",
+          "600": "#343A42",
+          "700": "#20252B",
+          "800": "#121417",
+          "900": "#050507",
+          "1000": "#000000"
+        },
+        "usage": "Use cool silver-white or absolute black fields, one strong ink mass, and fine neutral hierarchy. Body copy uses a cooler mid-gray than metadata; avoid muddy green-gray and equal contrast everywhere."
+      },
+      "semantic": {
+        "success": "#4F7A62",
+        "warning": "#B78A33",
+        "error": "#C9554B",
+        "info": "#2454FF"
+      },
+      "surface": {
+        "background": "#F1F2F5 or #030405 depending on the selected family",
+        "card": "#FAFAFC on light fields or #0A0C0E on dark fields",
+        "elevated": "#FFFFFF on light fields or #14171B on dark fields"
+      },
+      "contrast_strategy": "Hard black-white macro contrast, cool-gray typographic layering, and one concentrated cobalt-violet light event; accents are sparse and semantic."
+    },
+    "typography": {
+      "type_scale": {
+        "display": {
+          "size": "72-116px at 1600x900",
+          "weight": "430-520",
+          "line_height": "0.96-1.05",
+          "tracking": "-0.025em"
+        },
+        "heading_1": {
+          "size": "54-72px",
+          "weight": "450-540",
+          "line_height": "1.05-1.12",
+          "tracking": "-0.025em"
+        },
+        "heading_2": {
+          "size": "36-46px",
+          "weight": "450-540",
+          "line_height": "1.10-1.18",
+          "tracking": "-0.015em"
+        },
+        "heading_3": {
+          "size": "26-32px",
+          "weight": "450-540",
+          "line_height": "1.15-1.25",
+          "tracking": "-0.008em"
+        },
+        "body": {
+          "size": "24-28px",
+          "weight": "380-450",
+          "line_height": "1.45-1.62",
+          "tracking": "0"
+        },
+        "body_small": {
+          "size": "20-23px",
+          "weight": "380-450",
+          "line_height": "1.42-1.55",
+          "tracking": "0.005em"
+        },
+        "caption": {
+          "size": "15-18px",
+          "weight": "400-500",
+          "line_height": "1.35-1.5",
+          "tracking": "0.025em"
+        },
+        "overline": {
+          "size": "13-16px",
+          "weight": "450-550",
+          "line_height": "1.2-1.35",
+          "tracking": "0.12em"
+        }
+      },
+      "font_families": {
+        "heading": "Avenir Next, Helvetica Neue, Hiragino Sans GB W3, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif",
+        "body": "Avenir Next, Helvetica Neue, Hiragino Sans GB W3, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif",
+        "mono": "Menlo, SFMono-Regular, JetBrains Mono, Noto Sans Mono CJK SC, monospace"
+      },
+      "font_style_notes": "Use a geometric-humanist Latin grotesk with light modern Chinese sans. Authority comes from scale, tight display tracking, and spatial isolation rather than heavy weight. Medium faces are reserved for metrics; monospace is restricted to indices, coordinates, and micro labels."
+    },
+    "spacing": {
+      "base_unit": "8px at 1600x900",
+      "scale": [
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64,
+        80,
+        112,
+        144
+      ],
+      "content_density": "comfortable overall with compact density inside one evidence cluster",
+      "section_rhythm": "Large field margin, compact title-to-subtitle gap, then a pronounced pause before the bounded diagram; internal modules use consistent 24-40px gaps."
+    },
+    "layout": {
+      "grid_system": "12-column editorial grid with an 8px baseline and optional modular card subgrid",
+      "max_content_width": "86% of canvas width",
+      "columns": 12,
+      "gutter": "24-32px",
+      "breakpoints": {
+        "square": "1200x1200",
+        "landscape": "1600x900",
+        "portrait": "1200x1600",
+        "wide": "1920x1080"
+      },
+      "alignment_tendency": "Strict grid for information, asymmetric placement for the single visual anomaly"
+    },
+    "shape": {
+      "border_radius": {
+        "small": "6-10px",
+        "medium": "18-24px",
+        "large": "28-40px",
+        "pill": "999px"
+      },
+      "border_usage": "Subtle 1px technical borders on light families; low-contrast 1-2px edges on dark modules; no decorative double borders",
+      "divider_style": "Hairline rules, measurement ticks, sparse dashed connectors, and occasional cropped orbital arcs"
+    },
+    "elevation": {
+      "shadow_style": "no card shadows; optional large diffused optical haze behind the information system",
+      "levels": {
+        "low": "tonal surface separation only",
+        "medium": "overlap plus a one-step contrast change",
+        "high": "reserved for a single black or white specimen block"
+      },
+      "depth_cues": "Overlapping layers, cropped scale, line hierarchy, cool tonal steps, and one blurred cobalt-violet atmospheric field"
+    },
+    "iconography": {
+      "style": "Geometric technical glyphs, rings, cursors, ticks, arrows, and simple outlined symbols",
+      "stroke_weight": "1.5-3px at 1600x900",
+      "size_scale": "16, 24, 32, 48, and one optional 96px hero glyph",
+      "preferred_set": "Custom primitive SVG paths; avoid colorful icon packs and stock 3D pictograms"
+    },
+    "motion": {
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "duration_scale": {
+        "micro": "120-180ms",
+        "normal": "320-520ms",
+        "macro": "800-1400ms"
+      },
+      "entrance_pattern": "Path draw, index reveal, or quiet opacity rise from the diagram's logical start",
+      "exit_pattern": "Short fade or line retraction",
+      "philosophy": "Minimal functional motion that reveals reasoning order; static SVG and PNG remain the primary outputs"
+    },
+    "components": {
+      "button_style": "Not a primary infographic component; if needed, use a small monochrome pill with one thin border",
+      "input_style": "Not rendered in article graphics unless the subject explicitly depicts an interface; use flat outlined fields",
+      "card_style": "Flat bounded evidence modules with one hierarchy change, generous inner padding, and no drop shadow",
+      "navigation_pattern": "Indexed sequence labels, route lines, and directional reading cues",
+      "modal_style": "Not applicable; use one elevated specimen panel if a focus layer is required",
+      "list_style": "Ruled editorial rows, numbered evidence lines, or compact tags; bullets remain minimal",
+      "component_notes": "Modules are explanatory units, not dashboard widgets. One module should receive emphasis and the rest remain supporting evidence."
+    }
+  },
+  "design_style": {
+    "aesthetic": {
+      "mood": [
+        "quiet",
+        "intelligent",
+        "precise",
+        "speculative",
+        "editorial"
+      ],
+      "visual_metaphor": "Intelligence appears as a system being measured, indexed, connected, transformed, or simulated inside a controlled field.",
+      "era_influence": "Contemporary computational editorial design informed by scientific plates, laboratory projections, early interface notation, and abstract systems art.",
+      "genre": "quiet computational editorial",
+      "personality_traits": [
+        "curious",
+        "meticulous",
+        "restrained",
+        "conceptual",
+        "confident"
+      ],
+      "adjectives": [
+        "bounded",
+        "technical",
+        "atmospheric",
+        "legible",
+        "monochrome",
+        "systemic"
+      ]
+    },
+    "visual_language": {
+      "complexity": "rich inside one bounded cluster and minimal elsewhere",
+      "ornamentation": "subtle technical accents",
+      "whitespace_usage": "Whitespace or black void is an active field occupying 40-70 percent of the composition.",
+      "visual_weight_distribution": "One dominant information mass, one smaller title mass, and one restrained anomaly; avoid evenly weighted modules.",
+      "focal_strategy": "Single cognitive anchor supported by progressive detail",
+      "contrast_level": "High macro contrast with low-contrast internal scaffolding",
+      "texture_usage": "Smooth fields with optional fine mineral grain and one broad cobalt-violet optical haze at 6-15 percent opacity"
+    },
+    "composition": {
+      "hierarchy_method": "Scale contrast, typographic hierarchy, spatial isolation, and line weight",
+      "balance_type": "Asymmetric editorial balance or controlled radial balance for frameworks",
+      "flow_direction": "Left-to-right for processes, top-to-bottom for layers, center-out for frameworks, and editorial scan for cards",
+      "grouping_strategy": "Bounded evidence zone, shared alignment, proximity, ruled dividers, and explicit semantic connectors",
+      "negative_space_role": "Provides silence, reveals the system boundary, and prevents dense information from becoming dashboard noise"
+    },
+    "imagery": {
+      "photo_treatment": "Optional monochrome, high-contrast, tightly cropped specimen or image band; never a full lifestyle background",
+      "illustration_style": "Deterministic flat vector geometry with technical linework, orbital curves, measurement marks, and abstract glyphs",
+      "graphic_elements": "Rings, ellipses, low-bit moon fields, construction lines, large light-weight numerals, tiny tracked indices, rounded evidence plates, sparse junction sparks, one black specimen, and one diffused cobalt-violet light field",
+      "pattern_usage": "No wallpaper patterns; local dot fields, scan lines, or indexed grids may appear inside a bounded zone",
+      "image_shape": "Rectangular evidence band, circular specimen, cropped orbital arc, or one hard geometric block"
+    },
+    "interaction_feel": {
+      "feedback_style": "Precise and immediate with one accent-color state change",
+      "hover_behavior": "Optional thin-line brightening or node-index reveal",
+      "transition_personality": "smooth glide",
+      "loading_style": "Quiet path drawing or indexed progress ticks",
+      "microinteraction_density": "low"
+    },
+    "brand_voice_in_ui": {
+      "tone": "Concise, observant, research-minded, and slightly poetic without obscuring meaning",
+      "formality": "Professional editorial",
+      "cta_style": "Subtle suggestion",
+      "empty_state_approach": "One calm prompt and a single technical glyph in a large field",
+      "error_tone": "Direct and factual; state which exact text or relationship cannot fit and recommend splitting"
+    }
+  },
+  "visual_effects": {
+    "overview": {
+      "effect_intensity": "subtle optical accent",
+      "performance_tier": "lightweight",
+      "fallback_strategy": "Static SVG and PNG preserve all content and hierarchy",
+      "primary_technology": "SVG"
+    },
+    "background_effects": {
+      "type": "optical-haze",
+      "description": "An absolute black, silver-white, or cool-gray field with one large diffused cobalt-violet ellipse, optional extremely fine grain, and cropped orbital geometry.",
+      "technology": "SVG Gaussian blur plus deterministic Pillow Gaussian blur",
+      "params": {
+        "color_palette": [
+          "#030405",
+          "#121417",
+          "#F1F2F5",
+          "#F7F7F7",
+          "#2454FF",
+          "#7E7BFF"
+        ],
+        "speed": "0 for static output",
+        "density": "very low",
+        "opacity": "0.06-0.15 for the single optical field; 0.02-0.04 for grain",
+        "blend_mode": "normal or soft-light"
+      }
+    },
+    "particle_systems": {
+      "enabled": false,
+      "type": "connected-nodes",
+      "description": "Disabled by default; a few fixed junction sparks may represent semantic connection.",
+      "technology": "SVG circles",
+      "params": {
+        "count": "0-8 fixed marks",
+        "shape": "small circle",
+        "size_range": "2-7px",
+        "movement_pattern": "none",
+        "color_behavior": "one restrained cobalt or violet accent",
+        "interaction": "none",
+        "spawn_area": "semantic connector junctions only"
+      }
+    },
+    "3d_elements": {
+      "enabled": false,
+      "type": "abstract-geometry",
+      "description": "No real-time 3D; depth is represented through overlap, scale, and tonal fields.",
+      "technology": "none",
+      "params": {
+        "renderer": "none",
+        "lighting": "none",
+        "camera": "orthographic visual logic",
+        "materials": "flat matte",
+        "geometry": "circles, ellipses, rectangles, and lines",
+        "post_processing": [],
+        "interaction_model": "none"
+      }
+    },
+    "shader_effects": {
+      "enabled": false,
+      "type": "noise-distortion",
+      "description": "Shader effects are excluded from the base skill to keep outputs deterministic and portable.",
+      "technology": "none",
+      "params": {
+        "uniforms": {},
+        "vertex_manipulation": "none",
+        "fragment_output": "none",
+        "noise_type": "none",
+        "distortion": "none"
+      }
+    },
+    "scroll_effects": {
+      "parallax": {
+        "enabled": false,
+        "layers": "0",
+        "depth_range": "0",
+        "speed_curve": "none"
+      },
+      "scroll_triggered_animations": {
+        "enabled": false,
+        "trigger_points": [],
+        "animation_type": "none",
+        "scrub_behavior": "none"
+      },
+      "scroll_morphing": {
+        "enabled": false,
+        "description": "Not applicable to static article illustrations."
+      }
+    },
+    "text_effects": {
+      "type": "none",
+      "description": "Text remains crisp, static, and exact. Hierarchy comes from scale, family, weight, and placement.",
+      "technology": "SVG text and Pillow rasterization",
+      "params": {
+        "split_strategy": "by-line only for deterministic wrapping",
+        "animation_per_unit": "none",
+        "stagger": "0",
+        "effect_style": "none"
+      }
+    },
+    "cursor_effects": {
+      "enabled": false,
+      "type": "none",
+      "description": "A static cursor-like line or waypoint may be used as a visual glyph, never as interaction.",
+      "params": {
+        "shape": "line or ring",
+        "size": "16-48px",
+        "blend_mode": "normal",
+        "trail": "none",
+        "interaction_zone": "none"
+      }
+    },
+    "image_effects": {
+      "type": "none",
+      "description": "Optional images use monochrome conversion, controlled contrast, and a bounded crop.",
+      "technology": "static preprocessing",
+      "params": {
+        "filter_pipeline": [
+          "grayscale",
+          "contrast adjustment",
+          "optional fine grain"
+        ],
+        "hover_transform": "none",
+        "reveal_animation": "none",
+        "distortion_type": "none"
+      }
+    },
+    "glassmorphism_neumorphism": {
+      "enabled": false,
+      "style": "none",
+      "params": {
+        "blur_radius": "0",
+        "transparency": "0",
+        "border_treatment": "flat hairline",
+        "shadow_type": "none",
+        "light_source_angle": "none"
+      }
+    },
+    "canvas_drawings": {
+      "enabled": false,
+      "type": "data-visualization",
+      "description": "The base renderer uses a shared vector scene graph rather than an interactive canvas.",
+      "technology": "none",
+      "params": {
+        "draw_method": "none",
+        "animation_loop": "none",
+        "color_scheme": "family tokens",
+        "responsiveness": "fixed output dimensions",
+        "interaction": "none"
+      }
+    },
+    "svg_animations": {
+      "enabled": false,
+      "type": "path-draw",
+      "description": "Static SVG is the default; an external motion system may animate connector paths without changing content.",
+      "params": {
+        "animation_method": "none in base output",
+        "path_morphing": false,
+        "stroke_animation": false,
+        "filter_effects": []
+      }
+    },
+    "composite_notes": "Keep implementation deterministic: content, lines, nodes, text, tracking, and optical haze come from one scene graph and produce matching SVG and PNG. The blur is a single background-scale light event, never glassmorphism or neon. Decorative orbital arcs and measurement traces remain semantic atmosphere. Avoid WebGL, multi-color gradients, heavy font weights, muddy green-gray neutrals, and effects that reduce text fidelity."
+  }
+}

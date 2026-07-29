@@ -1,0 +1,54 @@
+{
+  "title": "K3 的注意力层，按 3:1 节奏循环",
+  "subtitle": "每个主干区块由 3 层 KDA 接 1 层 Gated MLA：前者混合长序列，后者周期性补充全局交互。",
+  "kicker": "K3 ARCHITECTURE / 02 / SEQUENCE",
+  "style": "pixel-moon",
+  "layout": "timeline",
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "nodes": [
+    {
+      "id": "kda1",
+      "note": "LAYER / 01",
+      "title": "KDA",
+      "body": "高效长序列混合"
+    },
+    {
+      "id": "kda2",
+      "note": "LAYER / 02",
+      "title": "KDA",
+      "body": "保持线性注意力节奏"
+    },
+    {
+      "id": "kda3",
+      "note": "LAYER / 03",
+      "title": "KDA",
+      "body": "继续传递长程状态"
+    },
+    {
+      "id": "mla",
+      "note": "LAYER / 04",
+      "title": "Gated MLA",
+      "body": "执行周期性全局交互",
+      "emphasis": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "kda1",
+      "to": "kda2"
+    },
+    {
+      "from": "kda2",
+      "to": "kda3"
+    },
+    {
+      "from": "kda3",
+      "to": "mla",
+      "label": "3 : 1"
+    }
+  ],
+  "footer": "93 ATTENTION LAYERS = 69 KDA + 24 GATED MLA / THE FINAL LAYER ALWAYS PERFORMS GLOBAL ATTENTION"
+}

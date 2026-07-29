@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>Kimi-inspired deterministic infographic</title>
+<defs>
+<filter id="soft-blur-1" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="90.00"/></filter>
+</defs>
+<rect x="0.00" y="0.00" width="1600.00" height="900.00" rx="0.00" fill="#030405"/>
+<ellipse cx="1216.00" cy="135.00" rx="352.00" ry="315.00" fill="#7E7BFF" opacity="0.080" filter="url(#soft-blur-1)"/>
+<ellipse cx="1472.00" cy="310.50" rx="704.00" ry="742.50" fill="none" stroke="#20252B" stroke-width="3"/>
+<ellipse cx="1512.00" cy="310.50" rx="440.00" ry="472.50" fill="none" stroke="#272D34" stroke-width="2"/>
+<ellipse cx="1184.00" cy="729.00" rx="592.00" ry="585.00" fill="none" stroke="#272D34" stroke-width="2"/>
+<ellipse cx="1248.00" cy="162.00" rx="6.00" ry="6.00" fill="#2654FF"/>
+<ellipse cx="1328.00" cy="351.00" rx="5.00" ry="5.00" fill="#7E7BFF"/>
+<text x="72.00" y="65.00" fill="#7E858F" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="1.15" text-anchor="start">
+<tspan x="72.00" dy="0.00">K3 ARCHITECTURE / 01 / WIDTH</tspan>
+</text>
+<text x="72.00" y="150.00" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="62" font-weight="500" letter-spacing="-1.0" text-anchor="start">
+<tspan x="72.00" dy="0.00">2.8T 模型，为什么每个 Token 只激活</tspan>
+<tspan x="72.00" dy="64.48">104B？</tspan>
+</text>
+<text x="72.00" y="250.96" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" letter-spacing="-0.08" text-anchor="start">
+<tspan x="72.00" dy="0.00">K3 用 Stable LatentMoE 拆开总容量与单次计算：专家池很大，每个 Token 只走一条稀疏路径。</tspan>
+</text>
+<polyline points="408.70,536.48 426.90,536.48 426.90,536.48 445.10,536.48" fill="none" stroke="#454D58" stroke-width="2.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="445.10,536.48 436.66,541.84 436.66,531.12" fill="#454D58"/>
+<rect x="382.90" y="516.48" width="88.00" height="29.00" rx="10.00" fill="#030405" stroke="#272D34" stroke-width="1"/>
+<text x="426.90" y="537.48" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="middle">
+<tspan x="426.90" dy="0.00">路由打分</tspan>
+</text>
+<polyline points="781.80,536.48 800.00,536.48 800.00,536.48 818.20,536.48" fill="none" stroke="#2654FF" stroke-width="2.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="818.20,536.48 809.76,541.84 809.76,531.12" fill="#2654FF"/>
+<rect x="756.00" y="516.48" width="88.00" height="29.00" rx="10.00" fill="#030405" stroke="#272D34" stroke-width="1"/>
+<text x="800.00" y="537.48" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="middle">
+<tspan x="800.00" dy="0.00">稀疏选择</tspan>
+</text>
+<polyline points="1154.90,536.48 1173.10,536.48 1173.10,536.48 1191.30,536.48" fill="none" stroke="#454D58" stroke-width="2.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1191.30,536.48 1182.86,541.84 1182.86,531.12" fill="#454D58"/>
+<rect x="1129.10" y="516.48" width="88.00" height="29.00" rx="10.00" fill="#030405" stroke="#272D34" stroke-width="1"/>
+<text x="1173.10" y="537.48" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="middle">
+<tspan x="1173.10" dy="0.00">聚合输出</tspan>
+</text>
+<rect x="72.00" y="352.77" width="336.70" height="367.41" rx="22.00" fill="#0A0C0E" stroke="#272D34" stroke-width="1"/>
+<text x="100.00" y="387.77" fill="#7E858F" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="100.00" dy="0.00">01 / TOKEN</tspan>
+</text>
+<text x="100.00" y="429.77" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="100.00" dy="0.00">输入 Token</tspan>
+</text>
+<text x="100.00" y="498.77" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="100.00" dy="0.00">路由器根据当前 Token 的表示，</tspan>
+<tspan x="100.00" dy="30.80">为它选择需要调用的专家。</tspan>
+</text>
+<rect x="445.10" y="352.77" width="336.70" height="367.41" rx="22.00" fill="#0A0C0E" stroke="#272D34" stroke-width="1"/>
+<text x="473.10" y="387.77" fill="#7E858F" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="473.10" dy="0.00">02 / EXPERT SPACE</tspan>
+</text>
+<text x="473.10" y="448.77" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="46" font-weight="500" letter-spacing="-0.5" text-anchor="start">
+<tspan x="473.10" dy="0.00">896</tspan>
+</text>
+<text x="473.10" y="507.77" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="473.10" dy="0.00">896 个路由专家</tspan>
+</text>
+<text x="473.10" y="576.77" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="473.10" dy="0.00">巨大的专家空间提供模型宽度，</tspan>
+<tspan x="473.10" dy="30.80">但不会在每次前向计算中全部</tspan>
+<tspan x="473.10" dy="30.80">启用。</tspan>
+</text>
+<rect x="818.20" y="352.77" width="336.70" height="367.41" rx="22.00" fill="#14171B" stroke="#2654FF" stroke-width="2"/>
+<ellipse cx="840.20" cy="374.77" rx="5.00" ry="5.00" fill="#2654FF"/>
+<text x="846.20" y="387.77" fill="#2654FF" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="846.20" dy="0.00">03 / SPARSE ROUTE</tspan>
+</text>
+<text x="846.20" y="448.77" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="46" font-weight="500" letter-spacing="-0.5" text-anchor="start">
+<tspan x="846.20" dy="0.00">16 / 896</tspan>
+</text>
+<text x="846.20" y="507.77" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="846.20" dy="0.00">选择 16 个专家</tspan>
+</text>
+<text x="846.20" y="576.77" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="846.20" dy="0.00">每个 Token 只激活 16 个路由</tspan>
+<tspan x="846.20" dy="30.80">专家，并保留 2 个共享专家。</tspan>
+</text>
+<rect x="1191.30" y="352.77" width="336.70" height="367.41" rx="22.00" fill="#0A0C0E" stroke="#272D34" stroke-width="1"/>
+<text x="1219.30" y="387.77" fill="#7E858F" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="1219.30" dy="0.00">04 / ACTIVE</tspan>
+</text>
+<text x="1219.30" y="448.77" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="46" font-weight="500" letter-spacing="-0.5" text-anchor="start">
+<tspan x="1219.30" dy="0.00">104B</tspan>
+</text>
+<text x="1219.30" y="507.77" fill="#F7F7F4" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="1219.30" dy="0.00">104B 激活参数</tspan>
+</text>
+<text x="1219.30" y="576.77" fill="#B3B7BE" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="1219.30" dy="0.00">稀疏计算让 2.8T 总参数模型的</tspan>
+<tspan x="1219.30" dy="30.80">单次激活规模保持在 104B。</tspan>
+</text>
+<line x1="72.00" y1="842.00" x2="1528.00" y2="842.00" stroke="#272D34" stroke-width="1.00" stroke-linecap="round"/>
+<text x="72.00" y="870.00" fill="#7E858F" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="400" letter-spacing="0.55" text-anchor="start">
+<tspan x="72.00" dy="0.00">SOURCE / KIMI K3 TECHNICAL REPORT / 2.8T TOTAL · 104B ACTIVE · 16 OF 896 ROUTED EXPERTS</tspan>
+</text>
+</svg>

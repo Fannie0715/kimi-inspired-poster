@@ -1,0 +1,39 @@
+{
+  "title": "K3 如何同时扩展长度、深度与宽度？",
+  "subtitle": "它分别改造 Token、层与通道之间的信息流，再把视觉输入接入同一表示空间。",
+  "kicker": "K3 ARCHITECTURE / 03 / INFORMATION FLOW",
+  "style": "lab-blueprint",
+  "layout": "cards",
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "nodes": [
+    {
+      "id": "sequence",
+      "note": "01 / SEQUENCE",
+      "title": "长度：混合注意力",
+      "body": "KDA 混合长上下文，Gated MLA 周期性保留全局交互。",
+      "emphasis": true
+    },
+    {
+      "id": "depth",
+      "note": "02 / DEPTH",
+      "title": "深度：AttnRes",
+      "body": "每层可选择性读取 embedding、当前区块与之前区块的表示。"
+    },
+    {
+      "id": "width",
+      "note": "03 / WIDTH",
+      "title": "宽度：LatentMoE",
+      "body": "每个 Token 在 896 个路由专家中激活 16 个，执行稀疏通道混合。"
+    },
+    {
+      "id": "vision",
+      "note": "04 / VISION",
+      "title": "视觉：MoonViT-V2",
+      "body": "401M 视觉编码器经轻量投影器，把图像特征映射到共享 embedding 空间。"
+    }
+  ],
+  "footer": "SOURCE / KIMI K3 TECHNICAL REPORT FIG.2 / TOKEN × LAYER × CHANNEL × NATIVE VISION"
+}

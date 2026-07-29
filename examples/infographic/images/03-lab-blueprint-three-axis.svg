@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>Kimi-inspired deterministic infographic</title>
+<defs>
+<filter id="soft-blur-1" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="108.00"/></filter>
+</defs>
+<rect x="0.00" y="0.00" width="1600.00" height="900.00" rx="0.00" fill="#F5F6F5"/>
+<ellipse cx="1344.00" cy="189.00" rx="384.00" ry="297.00" fill="#6468DF" opacity="0.110" filter="url(#soft-blur-1)"/>
+<line x1="1056.00" y1="0.00" x2="1056.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1096.00" y1="0.00" x2="1096.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1136.00" y1="0.00" x2="1136.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1176.00" y1="0.00" x2="1176.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1216.00" y1="0.00" x2="1216.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1256.00" y1="0.00" x2="1256.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1296.00" y1="0.00" x2="1296.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1336.00" y1="0.00" x2="1336.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1376.00" y1="0.00" x2="1376.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1416.00" y1="0.00" x2="1416.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1456.00" y1="0.00" x2="1456.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1496.00" y1="0.00" x2="1496.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1536.00" y1="0.00" x2="1536.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1576.00" y1="0.00" x2="1576.00" y2="900.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="0.00" x2="1600.00" y2="0.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="37.00" x2="1600.00" y2="37.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="74.00" x2="1600.00" y2="74.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="111.00" x2="1600.00" y2="111.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="148.00" x2="1600.00" y2="148.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="185.00" x2="1600.00" y2="185.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="222.00" x2="1600.00" y2="222.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="259.00" x2="1600.00" y2="259.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="296.00" x2="1600.00" y2="296.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="333.00" x2="1600.00" y2="333.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="370.00" x2="1600.00" y2="370.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="407.00" x2="1600.00" y2="407.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="444.00" x2="1600.00" y2="444.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="481.00" x2="1600.00" y2="481.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="518.00" x2="1600.00" y2="518.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="555.00" x2="1600.00" y2="555.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="592.00" x2="1600.00" y2="592.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="629.00" x2="1600.00" y2="629.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="666.00" x2="1600.00" y2="666.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="703.00" x2="1600.00" y2="703.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="740.00" x2="1600.00" y2="740.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="777.00" x2="1600.00" y2="777.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="814.00" x2="1600.00" y2="814.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="851.00" x2="1600.00" y2="851.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<line x1="1056.00" y1="888.00" x2="1600.00" y2="888.00" stroke="#E2E5EA" stroke-width="1.00" stroke-linecap="round"/>
+<ellipse cx="1328.00" cy="225.00" rx="117.00" ry="117.00" fill="none" stroke="#9FA7B2" stroke-width="2"/>
+<ellipse cx="1328.00" cy="225.00" rx="67.50" ry="67.50" fill="none" stroke="#D5D9DE" stroke-width="1"/>
+<text x="72.00" y="65.00" fill="#858C97" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="1.15" text-anchor="start">
+<tspan x="72.00" dy="0.00">K3 ARCHITECTURE / 03 / INFORMATION FLOW</tspan>
+</text>
+<text x="72.00" y="150.00" fill="#101216" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="62" font-weight="500" letter-spacing="-1.0" text-anchor="start">
+<tspan x="72.00" dy="0.00">K3 如何同时扩展长度、深度与宽度？</tspan>
+</text>
+<text x="72.00" y="186.48" fill="#555D68" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" letter-spacing="-0.08" text-anchor="start">
+<tspan x="72.00" dy="0.00">它分别改造 Token、层与通道之间的信息流，再把视觉输入接入同一表示空间。</tspan>
+</text>
+<rect x="72.00" y="236.48" width="717.00" height="256.76" rx="24.00" fill="#E9EBF1" stroke="#193D73" stroke-width="2"/>
+<rect x="72.00" y="236.48" width="8.00" height="256.76" rx="24.00" fill="#193D73"/>
+<text x="100.00" y="271.48" fill="#193D73" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="100.00" dy="0.00">01 / SEQUENCE</tspan>
+</text>
+<text x="100.00" y="313.48" fill="#101216" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="100.00" dy="0.00">长度：混合注意力</tspan>
+</text>
+<text x="100.00" y="376.67" fill="#555D68" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="100.00" dy="0.00">KDA 混合长上下文，Gated MLA 周期性保留全局交互。</tspan>
+</text>
+<rect x="811.00" y="236.48" width="717.00" height="256.76" rx="24.00" fill="#FBFCFB" stroke="#D5D9DE" stroke-width="1"/>
+<text x="839.00" y="271.48" fill="#858C97" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="839.00" dy="0.00">02 / DEPTH</tspan>
+</text>
+<text x="839.00" y="313.48" fill="#101216" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="839.00" dy="0.00">深度：AttnRes</tspan>
+</text>
+<text x="839.00" y="376.67" fill="#555D68" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="839.00" dy="0.00">每层可选择性读取 embedding、当前区块与之前区块的表示。</tspan>
+</text>
+<rect x="72.00" y="515.24" width="717.00" height="256.76" rx="24.00" fill="#FBFCFB" stroke="#D5D9DE" stroke-width="1"/>
+<text x="100.00" y="550.24" fill="#858C97" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="100.00" dy="0.00">03 / WIDTH</tspan>
+</text>
+<text x="100.00" y="592.24" fill="#101216" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="100.00" dy="0.00">宽度：LatentMoE</tspan>
+</text>
+<text x="100.00" y="655.43" fill="#555D68" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="100.00" dy="0.00">每个 Token 在 896 个路由专家中激活 16 个，执行稀疏通道混合。</tspan>
+</text>
+<rect x="811.00" y="515.24" width="717.00" height="256.76" rx="24.00" fill="#FBFCFB" stroke="#D5D9DE" stroke-width="1"/>
+<text x="839.00" y="550.24" fill="#858C97" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="839.00" dy="0.00">04 / VISION</tspan>
+</text>
+<text x="839.00" y="592.24" fill="#101216" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="839.00" dy="0.00">视觉：MoonViT-V2</tspan>
+</text>
+<text x="839.00" y="655.43" fill="#555D68" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="839.00" dy="0.00">401M 视觉编码器经轻量投影器，把图像特征映射到共享 embedding</tspan>
+<tspan x="839.00" dy="30.80">空间。</tspan>
+</text>
+<line x1="72.00" y1="842.00" x2="1528.00" y2="842.00" stroke="#D5D9DE" stroke-width="1.00" stroke-linecap="round"/>
+<text x="72.00" y="870.00" fill="#858C97" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="400" letter-spacing="0.55" text-anchor="start">
+<tspan x="72.00" dy="0.00">SOURCE / KIMI K3 TECHNICAL REPORT FIG.2 / TOKEN × LAYER × CHANNEL × NATIVE VISION</tspan>
+</text>
+</svg>

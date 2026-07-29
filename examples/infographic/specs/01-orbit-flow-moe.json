@@ -1,0 +1,60 @@
+{
+  "title": "2.8T 模型，为什么每个 Token 只激活 104B？",
+  "subtitle": "K3 用 Stable LatentMoE 拆开总容量与单次计算：专家池很大，每个 Token 只走一条稀疏路径。",
+  "kicker": "K3 ARCHITECTURE / 01 / WIDTH",
+  "style": "orbit-flow",
+  "layout": "flow",
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "nodes": [
+    {
+      "id": "token",
+      "note": "01 / TOKEN",
+      "title": "输入 Token",
+      "body": "路由器根据当前 Token 的表示，为它选择需要调用的专家。"
+    },
+    {
+      "id": "pool",
+      "note": "02 / EXPERT SPACE",
+      "title": "896 个路由专家",
+      "body": "巨大的专家空间提供模型宽度，但不会在每次前向计算中全部启用。",
+      "metric": "896"
+    },
+    {
+      "id": "select",
+      "note": "03 / SPARSE ROUTE",
+      "title": "选择 16 个专家",
+      "body": "每个 Token 只激活 16 个路由专家，并保留 2 个共享专家。",
+      "metric": "16 / 896",
+      "emphasis": true
+    },
+    {
+      "id": "active",
+      "note": "04 / ACTIVE",
+      "title": "104B 激活参数",
+      "body": "稀疏计算让 2.8T 总参数模型的单次激活规模保持在 104B。",
+      "metric": "104B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "token",
+      "to": "pool",
+      "label": "路由打分"
+    },
+    {
+      "from": "pool",
+      "to": "select",
+      "label": "稀疏选择",
+      "emphasis": true
+    },
+    {
+      "from": "select",
+      "to": "active",
+      "label": "聚合输出"
+    }
+  ],
+  "footer": "SOURCE / KIMI K3 TECHNICAL REPORT / 2.8T TOTAL · 104B ACTIVE · 16 OF 896 ROUTED EXPERTS"
+}

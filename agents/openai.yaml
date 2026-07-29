@@ -1,4 +1,4 @@
 interface:
-  display_name: "Kimi-inspired Poster"
-  short_description: "把 Kimi 与 K3 宣传片审美拆成七种稳定生图风格"
-  default_prompt: "Use $kimi-inspired-poster to select one Kimi-inspired visual family, generate an original image in that family by default, and return the family, recipe, and final prompt."
+  display_name: "Kimi Visual System"
+  short_description: "先确认海报封面或信息图PPT，再稳定输出 Kimi 视觉"
+  default_prompt: "Use $kimi-inspired-poster to confirm whether I need a poster/cover or an infographic/PPT visual, then create it in the corresponding Kimi-inspired branch."

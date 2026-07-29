@@ -1,86 +1,106 @@
-# Kimi-inspired Poster
+# Kimi Visual System
 
 我是真的很喜欢 Kimi 的审美。
 
-尤其是看完 K3 那组宣传片之后：黑色场域、像素月球、测量装置、宇宙索引，还有那种克制到近乎沉默的文字。它不是常见的“科技蓝 + 发光大脑”，更像一套正在运算的视觉语言。
+尤其是看完 K3 那组宣传片之后：黑色场域、像素月球、实验装置、宇宙索引，还有那种克制到近乎沉默的文字。它不是常见的“科技蓝 + 发光大脑”，更像一套正在运算的视觉语言。
 
-所以我把自己喜欢的部分一点点拆开，做成了这个生图 Skill。你不需要会写很长的 Prompt，只要给它一个主题，它会从七种视觉风格里自动挑选，也可以按你指定的风格生成海报。
+一开始，我只把它做成了一个海报生图 Skill。后来实际拿它做文章和 PPT 时，我发现另一种需求也很常见：不是生成一张氛围图，而是把流程、模型结构、指标和大段中文准确地排进图片里。
 
-这不是 Kimi 或 Moonshot AI 的官方项目，也不是复刻官方宣传片。它更像是一份个人审美笔记：把我从 K3 和 Kimi 公开视觉里理解到的高层设计机制，整理成一套所有人都可以使用的生图规则。
+所以现在，它变成了一个完整的双分支视觉 Skill：
 
-![七种视觉家族的 K3 海报总览](examples/images/k3-family-overview.jpg)
+- **海报 / 封面分支**：负责氛围、主体和视觉冲击，默认直接生成图片。
+- **信息图 / PPT 分支**：负责流程、框架、数据和多文字排版，输出可编辑 SVG 与匹配的 PNG。
 
-## 为什么做这个
+开始制作前，Skill 会先和你确认要走哪个分支。两套系统共享 Kimi-inspired 的视觉 DNA，但不会把海报做成仪表盘，也不会让图片模型去拼写长段中文。
 
-一开始我只是想生成几张“像 Kimi 那样安静、冷静、又有一点宇宙感”的图，但模型很容易把科技感理解成蓝色渐变、霓虹 UI、发光大脑，或者直接回到旧纸张拼贴。
+这不是 Kimi 或 Moonshot AI 的官方项目，也不是对官方宣传片的逐帧复刻。它更像是一份因为太喜欢 K3 视觉而做的个人审美笔记。
 
-后来我发现，真正值得拆的不是某一张图，而是它背后的视觉秩序。于是这个 Skill 会先选择视觉家族，再固定背景、生成系统、密度、字体层级和异常点。即使换成日历、文章封面或产品海报，成品仍然像来自同一个世界。
+![海报分支七种视觉家族](examples/images/k3-family-overview.jpg)
 
-共同视觉公式：
+## 两个分支
+
+| 你想做的内容 | 使用分支 | 默认交付 |
+|---|---|---|
+| 海报、封面、头图、宣传图、发布图、日历、生图 Prompt | Poster / Cover | 成图 + 最终 Prompt + 风格配方 |
+| 信息图、PPT 配图、流程图、框架图、时间线、数据卡、多文字图片 | Infographic / PPT | JSON spec + 可编辑 SVG + PNG |
+
+如果需求很明确，它会简短确认：
+
+```text
+我会走“信息图 / PPT 配图”分支，默认输出可编辑 SVG、PNG 和排版 spec，可以吗？
+```
+
+如果需求有歧义，它只问一个问题：
+
+```text
+这次想做 ① 海报 / 封面，还是 ② 信息图 / PPT 配图？
+```
+
+## 分支一：海报与封面
+
+这条分支保留原来的七个生图家族：
+
+1. **Black Orbit / 黑域轨道**：黑色场域、弹性轨道与微小交点。
+2. **Pixel Moon / 像素登月**：纯黑背景、低比特月球和离散像素。
+3. **White Lab / 白场实验室**：冷白实验场、测量工具和科学装置。
+4. **Cosmic Index / 宇宙索引**：模型规模、知识索引和宇宙标本。
+5. **Gray Proofboard / 灰域证据板**：主证据窗口、超大编号和克制注释。
+6. **Kinetic Glyph / 字符变形**：字符在书法、粒子与几何之间变化。
+7. **Simulation Window / 模拟窗口**：黑白证据外壳包围一个彩色模拟世界。
+
+<p>
+  <img src="examples/images/01-black-orbit-k3.png" alt="Black Orbit K3" width="48%">
+  <img src="examples/images/02-pixel-moon-k3.png" alt="Pixel Moon K3" width="48%">
+</p>
+<p>
+  <img src="examples/images/03-white-lab-k3.png" alt="White Lab K3" width="48%">
+  <img src="examples/images/04-cosmic-index-k3.png" alt="Cosmic Index K3" width="48%">
+</p>
+<p>
+  <img src="examples/images/05-gray-proofboard-k3.png" alt="Gray Proofboard K3" width="48%">
+  <img src="examples/images/06-kinetic-glyph-k3.png" alt="Kinetic Glyph K3" width="48%">
+</p>
+
+![Simulation Window K3](examples/images/07-simulation-window-k3.png)
+
+海报分支的共同公式：
 
 ```text
 一个场域 + 一个生成系统 + 受控密度 + 技术层级 + 一个异常点
 ```
 
-默认直接生成图片；只有明确要求“只要 Prompt”时才输出提示词。
+它适合一句核心表达，不负责排进数段正文或精确流程。
 
-## 七种视觉家族
+## 分支二：信息图与 PPT 配图
 
-### 1. Black Orbit / 黑域轨道
+这条分支不依赖图片模型排文字。所有真实文本都由确定性排版器写入，因此中文、数字、单位和连接关系可以保持准确。
 
-黑色颗粒场、巨大弹性圆膜、极细白色轮廓与微小彩色交点。适合协作网络、社区、Agent 系统、生态与关系主题。
+它也有七个视觉家族：
 
-![Black Orbit K3](examples/images/01-black-orbit-k3.png)
-
-### 2. Pixel Moon / 像素登月
-
-纯黑背景、1-bit 或 low-bit 灰阶抖动、像素月球、传送门和点阵字体。适合开发者文化、招募、黑客、探索与 moonshot 主题。
-
-![Pixel Moon K3](examples/images/02-pixel-moon-k3.png)
-
-### 3. White Lab / 白场实验室
-
-冷白或灰绿色实验场、手、卡尺、探针、黑色球体和测量图。适合研究、推理、模型架构、工具与人机协作。
-
-![White Lab K3](examples/images/03-white-lab-k3.png)
-
-### 4. Cosmic Index / 宇宙索引
-
-干净骨白数字场、宇宙标本、ASCII、科学版画、轨道索引与衬线声明。适合模型发布、知识、记忆、规模与前沿研究。
-
-![Cosmic Index K3](examples/images/04-cosmic-index-k3.png)
-
-### 5. Gray Proofboard / 灰域证据板
-
-中灰数字场、一个主证据窗口、模糊人物或对象、超大编号与克制注释。适合产品能力、案例、报告和发布总结。
-
-![Gray Proofboard K3](examples/images/05-gray-proofboard-k3.png)
-
-### 6. Kinetic Glyph / 字符变形
-
-一个字符在书法、ASCII、粒子和几何轮廓之间变形。适合一句口号、版本揭示、语言、多模态与身份预热。
-
-![Kinetic Glyph K3](examples/images/06-kinetic-glyph-k3.png)
-
-### 7. Simulation Window / 模拟窗口
-
-黑白证据外壳包围一个彩色模拟世界。适合游戏、空间计算、3D、交互原型和生成式产品演示。
-
-![Simulation Window K3](examples/images/07-simulation-window-k3.png)
-
-## 同一内容，不同家族
-
-除了发布海报，同一个实用任务也可以由不同家族解释。下面两张都是 2026 年 8 月日历：
+1. **Orbit Flow / 黑域轨道流程**：Agent、协作网络和过程关系。
+2. **Pixel Moon / 像素月面图解**：离散步骤、技术循环和开发者主题。
+3. **Lab Blueprint / 白场实验图解**：架构、机制和复杂原理拆解。
+4. **Knowledge Index / 宇宙索引图谱**：模型规格、研究总结和知识结构。
+5. **Proof Grid / 灰域证据矩阵**：案例、证据、对比和多部分说明。
+6. **Signal Panel / 黑域信号面板**：产品能力、指标和密集信息模块。
+7. **Glyph Editorial / 字形概念页**：章节开场、核心观点和高冲击表达。
 
 <p>
-  <img src="examples/images/08-black-orbit-august-2026-calendar.png" alt="Black Orbit August 2026 Calendar" width="48%">
-  <img src="examples/images/09-cosmic-index-august-2026-calendar.png" alt="Cosmic Index August 2026 Calendar" width="48%">
+  <img src="examples/infographic/images/01-orbit-flow-moe.png" alt="Orbit Flow K3 MoE" width="48%">
+  <img src="examples/infographic/images/02-pixel-moon-hybrid-attention.png" alt="Pixel Moon K3 Attention" width="48%">
+</p>
+<p>
+  <img src="examples/infographic/images/03-lab-blueprint-three-axis.png" alt="Lab Blueprint K3" width="48%">
+  <img src="examples/infographic/images/04-knowledge-index-specs.png" alt="Knowledge Index K3" width="48%">
+</p>
+<p>
+  <img src="examples/infographic/images/05-proof-grid-attnres.png" alt="Proof Grid K3 AttnRes" width="48%">
+  <img src="examples/infographic/images/06-signal-panel-quantization.png" alt="Signal Panel K3 Quantization" width="48%">
 </p>
 
-- 黑域轨道：把日历放进黑色空间与弹性圆膜系统。
-- 宇宙索引：把日历做成一张干净的天体知识索引。
+![Glyph Editorial K3 Agentic RL](examples/infographic/images/07-glyph-editorial-agentic-rl.png)
 
-这些案例均由 Skill 的提示词规则生成，用于展示家族区分度，不是 Kimi 或 Moonshot AI 官方物料。
+这些案例使用同一套 K3 技术内容测试七种版式。每张图都同时保留 PNG、SVG 和生成 spec。
 
 ## 安装
 
@@ -100,47 +120,39 @@ git clone https://github.com/Fannie0715/kimi-inspired-poster.git ~/.agents/skill
 
 ## 使用
 
-自动选择视觉家族：
+### 做一张封面
 
 ```text
-用 $kimi-inspired-poster 做一张关于“复杂问题，应该被看见”的 16:9 发布图。
+用 $kimi-inspired-poster 做一张关于“复杂问题，应该被看见”的公众号封面。
 ```
 
-指定视觉家族：
+### 做一张信息图
+
+```text
+用 $kimi-inspired-poster 把这段文章整理成一张 16:9 流程信息图。
+```
+
+### 做 PPT 配图
+
+```text
+用 $kimi-inspired-poster 把 K3 的模型结构做成三张 16:9 PPT 配图。
+```
+
+### 指定风格
 
 ```text
 用 $kimi-inspired-poster 的 black-orbit 做一张 AI 社区协作海报。
 ```
 
 ```text
-用 pixel-moon 做一张标题为 BUILD THE UNKNOWN 的开发者招募海报。
+用 infographic-ppt 分支的 lab-blueprint 解释这个工作流程。
 ```
+
+### 跳过确认
 
 ```text
-用 cosmic-index 做一张 2026 年 8 月日历，3:4。
+直接走信息图分支，不用确认，输出 SVG 和 PNG。
 ```
-
-只输出提示词：
-
-```text
-用 white-lab 把“人类正在校准 AI”做成海报，只给我最终 Prompt。
-```
-
-## 默认工作流
-
-1. 从七个视觉家族中选择一个。
-2. 选择一个兼容的空间构图配方。
-3. 编译画幅、主体、文字、颜色、材质和禁止项。
-4. 生成图片。
-5. 按缩略图和全尺寸质量门槛检查，必要时修复一次。
-
-更完整的规则见：
-
-- [`SKILL.md`](SKILL.md)
-- [`style-families.md`](references/style-families.md)
-- [`style-dna.md`](references/style-dna.md)
-- [`recipe-library.md`](references/recipe-library.md)
-- [`quality-gate.md`](references/quality-gate.md)
 
 ## 项目结构
 
@@ -151,35 +163,39 @@ kimi-inspired-poster/
 ├── LICENSE
 ├── agents/
 │   └── openai.yaml
-├── examples/
-│   ├── images/
-│   └── test-briefs.md
-└── references/
-    ├── style-families.md
-    ├── style-dna.md
-    ├── recipe-library.md
-    ├── quality-gate.md
-    └── website-evidence.md
+├── scripts/
+│   └── render_infographic.py
+├── references/
+│   ├── poster-workflow.md
+│   ├── style-families.md
+│   ├── style-dna.md
+│   ├── recipe-library.md
+│   ├── quality-gate.md
+│   ├── infographic-workflow.md
+│   ├── infographic-layout-families.md
+│   ├── infographic-content-schema.md
+│   ├── infographic-design-dna.json
+│   └── infographic-qa-checklist.md
+└── examples/
+    ├── images/
+    └── infographic/
+        ├── images/
+        └── specs/
 ```
 
-## 设计来源与边界
+## 设计边界
 
 视觉语法来自对 Kimi K3 公开宣传片和官方页面的高层设计分析：
 
 - [Kimi 全球大使计划](https://www.kimi.com/zh-cn/lp/kimi-ambassador)
 - [Moonshot AI Careers](https://careers.kimi.com/)
 
-Skill 的组织方式参考了以下公开项目的 Prompt compiler、variation engine 和 quality gate 思路，但没有继承它们的纸张或 zine 美学：
-
-- [moonlin1213/muted-zine-poster-v01](https://github.com/moonlin1213/muted-zine-poster-v01)
-- [LiamGvchi/gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster)
-
 本项目：
 
 - 不是 Moonshot AI 或 Kimi 官方产品；
 - 不包含 Kimi/Moonshot Logo；
 - 不复制官方宣传片画面、网页截图或专有品牌锁定字样；
-- 所有示范图均为原创 AI 生成案例。
+- 所有示范图均为原创案例。
 
 ## License
 

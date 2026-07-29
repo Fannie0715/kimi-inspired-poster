@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>Kimi-inspired deterministic infographic</title>
+<defs>
+<filter id="soft-blur-1" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="99.00"/></filter>
+</defs>
+<rect x="0.00" y="0.00" width="1600.00" height="900.00" rx="0.00" fill="#08090B"/>
+<ellipse cx="1264.00" cy="180.00" rx="336.00" ry="270.00" fill="#2454FF" opacity="0.150" filter="url(#soft-blur-1)"/>
+<ellipse cx="1152.00" cy="180.00" rx="99.00" ry="99.00" fill="none" stroke="#202632" stroke-width="6"/>
+<ellipse cx="1152.00" cy="180.00" rx="132.75" ry="132.75" fill="none" stroke="#202632" stroke-width="6"/>
+<ellipse cx="1152.00" cy="180.00" rx="166.50" ry="166.50" fill="none" stroke="#202632" stroke-width="6"/>
+<ellipse cx="1152.00" cy="180.00" rx="200.25" ry="200.25" fill="none" stroke="#202632" stroke-width="6"/>
+<line x1="1152.00" y1="0.00" x2="1152.00" y2="288.00" stroke="#2454FF" stroke-width="3.00" stroke-linecap="round"/>
+<text x="72.00" y="65.00" fill="#7C8490" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="1.15" text-anchor="start">
+<tspan x="72.00" dy="0.00">K3 SYSTEM / 06 / NATIVE QUANTIZATION</tspan>
+</text>
+<text x="72.00" y="150.00" fill="#F8F8F5" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="62" font-weight="500" letter-spacing="-1.0" text-anchor="start">
+<tspan x="72.00" dy="0.00">K3 把原生量化提前放进训练</tspan>
+</text>
+<text x="72.00" y="186.48" fill="#BBC0C8" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" letter-spacing="-0.08" text-anchor="start">
+<tspan x="72.00" dy="0.00">量化不是模型训练完后的临时压缩：K3 从 SFT 阶段开始进行量化感知训练，再以低精度权重与激活部署。</tspan>
+</text>
+<rect x="72.00" y="236.48" width="717.00" height="256.76" rx="20.00" fill="#101318" stroke="#2454FF" stroke-width="2"/>
+<ellipse cx="94.00" cy="258.48" rx="5.00" ry="5.00" fill="#2454FF"/>
+<text x="100.00" y="271.48" fill="#2454FF" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="100.00" dy="0.00">01 / TRAINING</tspan>
+</text>
+<text x="100.00" y="313.48" fill="#F8F8F5" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="100.00" dy="0.00">QAT 从 SFT 开始</tspan>
+</text>
+<text x="100.00" y="376.67" fill="#BBC0C8" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="100.00" dy="0.00">训练阶段就模拟低精度数值行为，而不是部署前再补一次量化。</tspan>
+</text>
+<rect x="811.00" y="236.48" width="717.00" height="256.76" rx="20.00" fill="#020304" stroke="#242A32" stroke-width="1"/>
+<text x="839.00" y="271.48" fill="#7C8490" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="839.00" dy="0.00">02 / WEIGHTS</tspan>
+</text>
+<text x="839.00" y="313.48" fill="#F8F8F5" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="839.00" dy="0.00">MXFP4 权重</tspan>
+</text>
+<text x="839.00" y="376.67" fill="#BBC0C8" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="839.00" dy="0.00">模型权重使用 MXFP4，降低大规模 MoE 的部署存储与传输压力。</tspan>
+</text>
+<rect x="72.00" y="515.24" width="717.00" height="256.76" rx="20.00" fill="#020304" stroke="#242A32" stroke-width="1"/>
+<text x="100.00" y="550.24" fill="#7C8490" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="100.00" dy="0.00">03 / ACTIVATION</tspan>
+</text>
+<text x="100.00" y="592.24" fill="#F8F8F5" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="100.00" dy="0.00">MXFP8 激活</tspan>
+</text>
+<text x="100.00" y="655.43" fill="#BBC0C8" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="100.00" dy="0.00">运行时激活使用 MXFP8，在低精度与数值范围之间取得平衡。</tspan>
+</text>
+<rect x="811.00" y="515.24" width="717.00" height="256.76" rx="20.00" fill="#020304" stroke="#242A32" stroke-width="1"/>
+<text x="839.00" y="550.24" fill="#7C8490" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="500" letter-spacing="0.75" text-anchor="start">
+<tspan x="839.00" dy="0.00">04 / ENGINES</tspan>
+</text>
+<text x="839.00" y="592.24" fill="#F8F8F5" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.35" text-anchor="start">
+<tspan x="839.00" dy="0.00">三套推荐引擎</tspan>
+</text>
+<text x="839.00" y="655.43" fill="#BBC0C8" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.04" text-anchor="start">
+<tspan x="839.00" dy="0.00">vLLM</tspan>
+<tspan x="839.00" dy="30.80">SGLang</tspan>
+<tspan x="839.00" dy="30.80">TokenSpeed</tspan>
+</text>
+<line x1="72.00" y1="842.00" x2="1528.00" y2="842.00" stroke="#242A32" stroke-width="1.00" stroke-linecap="round"/>
+<text x="72.00" y="870.00" fill="#7C8490" font-family="Menlo, SFMono-Regular, JetBrains Mono, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, monospace" font-size="13" font-weight="400" letter-spacing="0.55" text-anchor="start">
+<tspan x="72.00" dy="0.00">OFFICIAL MODEL CARD / MXFP4 WEIGHTS + MXFP8 ACTIVATIONS / QUANTIZATION-AWARE TRAINING</tspan>
+</text>
+</svg>
